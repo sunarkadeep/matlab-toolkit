@@ -312,7 +312,7 @@ idx = find(x>3);
 Used to generate random numbers between a specified range. The following commands are generally used - 
 - `rand` 
 	- `x = rand;` returns a single random decimal number between 0 and 1
-	- `x = rand(m);` returns an `m x nm matrix, each a single random decimal number between 0 and 1
+	- `x = rand(m);` returns an `m x m` matrix, each a single random decimal number between 0 and 1
 	- `x = rand(m,n);` returns an `m x n` matrix, each a single random decimal number between 0 and 1
 - `randn` - same as `rand` in terms of arguments passed; but `randn` returns any random number between ${}- \infty{}$  to ${}\infty{}$, with mean at 0, thereby values cluster near 0 and taper off on either side.
 - `randi` - returns a random integer
